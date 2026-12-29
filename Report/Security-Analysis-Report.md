@@ -3,9 +3,7 @@
 ##  Introduction
 
 As part of Task 2 of my cybersecurity internship, I performed a basic network traffic analysis using Wireshark.
-
 The main purpose of this activity was to understand how network communication works, identify commonly used protocols, and check for any unusual activity in the captured traffic.
-
 I performed this exercise using my own computer and normal internet activity.
 
 ##  Tools Used
@@ -17,9 +15,7 @@ I performed this exercise using my own computer and normal internet activity.
 ##  Practical Work
 
 First, I opened Wireshark and selected my active network interface to start capturing traffic.
-
 After starting the capture, I browsed a few websites and generated some network activity. I also performed a ping test to check network connectivity.
-
 Once enough packets were collected, I stopped the capture and started examining the traffic using Wireshark display filters.
 
 ##  Protocols Identified
@@ -74,8 +70,6 @@ Through this practical exercise, I gained a better understanding of:
 ##  Conclusion
 
 This task gave me practical experience with Wireshark and basic defensive network traffic analysis.
-
 I was able to capture traffic from my own computer, identify different protocols, and understand how network communication can be examined for possible security concerns.
-
 It was a useful learning experience and helped me improve my basic knowledge of network security and defensive analysis.
 
